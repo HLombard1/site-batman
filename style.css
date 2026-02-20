@@ -1,3 +1,14 @@
 body {
     background-color: rgb(189, 57, 57);
+    color: rgb(255, 255, 255);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+    background-image: url("https://m.media-amazon.com/images/S/pv-target-images/cf53ae56035a69b6afb0bb363f81f87c243e12254b5ecb183ee7cf67f0805523.jpg");
+    background-size: cover;
+}
+
+img {
+    width: 400;
+    height: 700;
+    border-radius: 50px;
 }
